@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="de">
+<head><script>(function(){try{var d=document.documentElement,m=document.cookie.match(/(?:^|; )ub_lang=(en|de)/),q=/[?&]lang=(en|de)/.exec(location.search),l=q?q[1]:(m?m[1]:localStorage.getItem('ub_lang'));if(l==='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},2500)}}catch(e){}})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Das Setup – UNIQUEBABY Gear in 3D</title>
+<meta name="description" content="Womit UNIQUEBABY Musik und Videos macht: ASUS ROG Zephyrus G16, RØDE NT1 und NT1-A, KRK Rokit 5, MacBook Pro 16, Nikon ZR, NIKKOR Z 24-70 f/2.8 S II und DJI RS 4 Mini als 3D-Story.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#050506">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UNIQUEBABY">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://setup.uniquebaby.de/">
+<meta property="og:title" content="Das Setup – UNIQUEBABY Gear in 3D">
+<meta property="og:description" content="Scroll durch unser Gear: Laptops, Mikros, Monitore, Kamera, Objektiv und Gimbal, Stück für Stück in 3D.">
+<meta property="og:image" content="https://setup.uniquebaby.de/og.jpg">
+<meta property="og:image:secure_url" content="https://setup.uniquebaby.de/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="UNIQUEBABY Setup – Geräte in 3D">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Das Setup – UNIQUEBABY Gear in 3D">
+<meta name="twitter:description" content="Scroll durch unser Gear: Laptops, Mikros, Monitore, Kamera, Objektiv und Gimbal, Stück für Stück in 3D.">
+<meta name="twitter:image" content="https://setup.uniquebaby.de/og.jpg">
+<link rel="canonical" href="https://setup.uniquebaby.de/">
+<link rel="icon" href="favicon-light.png" type="image/png" media="(prefers-color-scheme: light)">
+<link rel="icon" href="favicon-dark.png" type="image/png" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/instrumentsans-latin-v.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/setup.css?v=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://setup.uniquebaby.de/#page","url":"https://setup.uniquebaby.de/","name":"Das Setup – UNIQUEBABY Gear in 3D","description":"Womit UNIQUEBABY Musik und Videos macht, als 3D-Scroll-Story.","inLanguage":"de-DE","isPartOf":{"@type":"WebSite","name":"UNIQUEBABY","url":"https://uniquebaby.de/"},"publisher":{"@type":"Organization","name":"UNIQUEBABY","url":"https://uniquebaby.de/"},"mainEntity":{"@id":"https://setup.uniquebaby.de/#gear"}},{"@type":"ItemList","@id":"https://setup.uniquebaby.de/#gear","name":"UNIQUEBABY Setup","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Product","name":"ROG Zephyrus G16 (GU603VV)","brand":{"@type":"Brand","name":"ASUS"}}},{"@type":"ListItem","position":2,"item":{"@type":"Product","name":"NT1","brand":{"@type":"Brand","name":"RØDE"}}},{"@type":"ListItem","position":3,"item":{"@type":"Product","name":"NT1-A","brand":{"@type":"Brand","name":"RØDE"}}},{"@type":"ListItem","position":4,"item":{"@type":"Product","name":"Rokit 5","brand":{"@type":"Brand","name":"KRK"}}},{"@type":"ListItem","position":5,"item":{"@type":"Product","name":"MacBook Pro 16 (M3 Pro)","brand":{"@type":"Brand","name":"Apple"}}},{"@type":"ListItem","position":6,"item":{"@type":"Product","name":"ZR","brand":{"@type":"Brand","name":"Nikon"}}},{"@type":"ListItem","position":7,"item":{"@type":"Product","name":"NIKKOR Z 24-70mm f/2.8 S II","brand":{"@type":"Brand","name":"Nikon"}}},{"@type":"ListItem","position":8,"item":{"@type":"Product","name":"RS 4 Mini","brand":{"@type":"Brand","name":"DJI"}}}]}]}</script>
+</head>
+<body class="loading">
+
+<div class="ld" id="ld" aria-hidden="true">
+  <div class="ld-mark"><img src="assets/i/un.png" alt="" width="600" height="252"><i class="ld-fill"></i></div>
+  <div class="ld-t">Setup wird aufgebaut</div>
+  <div class="ld-bar"><i></i></div>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vig" aria-hidden="true"></div><div class="shade-b" aria-hidden="true"></div><div class="shade-r" aria-hidden="true"></div>
+<div class="fade" id="fade" aria-hidden="true"></div>
+
+<header class="hud">
+  <a class="hud-brand" href="#start" data-go="start"><img src="assets/i/un.png" alt="" width="600" height="252"><b>setup</b></a>
+  <div class="hud-n" aria-live="polite"><span id="hudN">01</span> / <span id="hudT">11</span><em id="hudL">Start</em></div>
+  <a class="hud-cta" href="https://uniquebaby.de/universum">UNIQUEBABY</a>
+</header>
+<nav class="rail" id="rail" aria-label="Kapitel"></nav>
+<div class="grain" aria-hidden="true"></div>
+<div class="prog" aria-hidden="true"><i id="prog"></i></div>
+<div class="cur" id="cur" aria-hidden="true"><i class="cur-dot"></i><i class="cur-ring"></i></div>
+<div id="spacer" aria-hidden="true"></div>
+
+<main id="story">
+
+<section class="ch hero" id="start" data-len="2.4" data-t="Start">
+  <div class="ia">
+    <p class="eyebrow" style="--i:0">UNIQUEBABY · Gear</p>
+    <h1 style="--i:1">Das Setup.</h1>
+    <p class="sub" style="--i:2">Womit wir Beats bauen, Vocals aufnehmen und Videos drehen. Gerät für Gerät, in 3D.</p>
+  </div>
+  <div class="cue"><i></i>Scroll. Wir saugen dich rein.</div>
+</section>
+
+<section class="ch person" id="unique" data-len="2" data-t="unique">
+  <div class="ia">
+    <p class="eyebrow" style="--i:0">Kapitel 01 · unique</p>
+    <h2 style="--i:1">Erst komme ich.</h2>
+    <p class="lead" style="--i:2">Gelo aka unique. Beats, Recording, Mix &amp; Master, Schnitt und Design. Fast alles davon passiert auf einem Laptop und vor zwei Mikros.</p>
+  </div>
+</section>
+
+<section class="ch dev" id="zephyrus" data-len="3.6" data-t="Zephyrus G16">
+  <div class="ia">
+    <p class="eyebrow" style="--i:0">Kapitel 02 · unique · Main Machine</p>
+    <h2 style="--i:1">ASUS ROG Zephyrus G16</h2>
+    <p class="model" style="--i:2">GU603VV · 2023</p>
+    <p class="lead" style="--i:3">Die Kommandozentrale. FL Studio, Adobe, 3D: Alles läuft hier drauf. Und wenn die Lüfter aufdrehen, weiß das ganze Studio, dass gerade gerendert wird.</p>
+  </div>
+  <div class="ib">
+    <p class="ib-k">Zephyrus G16 · Specs</p>
+    <dl class="specs">
+      <div style="--i:0"><dt>Prozessor</dt><dd><b>Core i9-13900H</b><span>14 Kerne (6P + 8E) · 20 Threads · bis 5,4 GHz</span></dd></div>
+      <div style="--i:1"><dt>Grafik</dt><dd><b>RTX 4060</b><span>8 GB GDDR6 · bis 120 W mit Dynamic Boost</span></dd></div>
+      <div style="--i:2"><dt>Display</dt><dd><b>16″ · 240 Hz</b><span>2560 × 1600 · ROG Nebula · G-Sync</span></dd></div>
+      <div style="--i:3"><dt>Arbeitsspeicher</dt><dd><b>16 GB</b><span>DDR4-3200 · erweiterbar bis 48 GB</span></dd></div>
+      <div style="--i:4"><dt>Speicher</dt><dd><b>1 TB + 2 TB</b><span>zwei NVMe-SSDs</span></dd></div>
+      <div style="--i:5"><dt>Gewicht</dt><dd><b>2,0 kg</b><span>1,99 bis 2,23 cm flach</span></dd></div>
+    </dl>
+  </div>
+  <div class="hs"><i></i><span>240-Hz-Nebula-Display</span></div>
+  <div class="hs"><i></i><span>i9-13900H + RTX 4060</span></div>
+</section>
+
+<section class="ch dev" id="nt1" data-len="3.2" data-t="RØDE NT1">
+  <div class="ia">
+    <p class="eyebrow" style="--i:0">Kapitel 03 · unique · Main Mic</p>
+    <h2 style="--i:1">RØDE NT1</h2>
+    <p class="model" style="--i:2">in Schwarz</p>
+    <p class="lead" style="--i:3">Das Main Mic. Jede Vocal-Spur von UNIQUEBABY fängt hier an. So leise, dass du den Raum hörst, bevor du dich selbst hörst.</p>
+  </div>
+  <div class="ib">
+    <p class="ib-k">NT1 · Specs</p>
+    <dl class="specs">
+      <div style="--i:0"><dt>Kapsel</dt><dd><b>1″ Großmembran</b><span>gold-sputtered</span></dd></div>
+      <div style="--i:1"><dt>Richtcharakteristik</dt><dd><b>Niere</b><span>Stimme vorne, Raum bleibt draußen</span></dd></div>
+      <div style="--i:2"><dt>Eigenrauschen</dt><dd><b>4 dBA</b><span>eins der leisesten Studiomikros überhaupt</span></dd></div>
+      <div style="--i:3"><dt>Frequenzbereich</dt><dd><b>20 Hz – 20 kHz</b><span>volles Spektrum</span></dd></div>
+      <div style="--i:4"><dt>Anschluss</dt><dd><b>XLR</b><span>48 V Phantomspeisung</span></dd></div>
+      <div style="--i:5"><dt>Finish</dt><dd><b>Mattschwarz</b><span>zweilagiger Korb, Shock Mount</span></dd></div>
+    </dl>
+  </div>
+  <div class="hs"><i></i><span>1″ Kapsel · gold-sputtered</span></div>
+  <div class="hs"><i></i><span>4 dBA Eigenrauschen</span></div>
+</section>
+
+<section class="ch dev" id="nt1a-krk" data-len="3.4" data-t="NT1-A & KRK">
+  <div class="ia">
+    <p class="eyebrow" style="--i:0">Kapitel 04 · unique · Second Mic &amp; Monitoring</p>
+    <h2 style="--i:1">RØDE NT1-A &amp; KRK Rokit 5</h2>
+    <p class="lead" style="--i:3">Das NT1-A ist das zweite Mic für Features, Backings und Doubles. Links und rechts die zwei KRKs mit den gelben Membranen: Wenn's hier knallt, knallt's überall.</p>
+  </div>
+  <div class="ib">
+    <p class="ib-k">NT1-A · Second Mic</p>
+    <dl class="specs">
+      <div style="--i:0"><dt>Eigenrauschen</dt><dd><b>5 dBA</b><span>1″ Kapsel, gold-sputtered</span></dd></div>
+      <div style="--i:1"><dt>Max. Schalldruck</dt><dd><b>137 dB SPL</b><span>verträgt auch laute Takes</span></dd></div>
+    </dl>
+    <p class="ib-k">2 × KRK Rokit 5 · Monitore</p>
+    <dl class="specs">
+      <div style="--i:2"><dt>Treiber</dt><dd><b>5″ + 1″ Kevlar</b><span>Woofer und Tweeter aus dem gleichen Material</span></dd></div>
+      <div style="--i:3"><dt>Leistung</dt><dd><b>55 W</b><span>Bi-Amp, Class D</span></dd></div>
+      <div style="--i:4"><dt>Frequenzbereich</dt><dd><b>43 Hz – 40 kHz</b><span>max. 104 dB SPL</span></dd></div>
+      <div style="--i:5"><dt>Gewicht</dt><dd><b>4,85 kg</b><span>pro Box · 285 × 190 × 241 mm</span></dd></div>
+    </dl>
+  </div>
+  <div class="hs"><i></i><span>NT1-A · Second Mic</span></div>
+  <div class="hs"><i></i><span>5″ Kevlar-Woofer</span></div>
+</section>
+
+<section class="ch person" id="pixelview" data-len="2" data-t="pixelview">
+  <div class="ia">
+    <p class="eyebrow" style="--i:0">Kapitel 05 · pixelviewproductions</p>
+    <h2 style="--i:1">Jetzt pixelview.</h2>
+    <p class="lead" style="--i:2">Nick Welter aka pixelviewproductions. Kamera, Licht, Schnitt, Grading. Seit 2025 drehen wir die UNIQUEBABY-Videos zusammen. Das hier ist sein Gear.</p>
+  </div>
+</section>
+
+<section class="ch dev" id="macbook" data-len="3.6" data-t="MacBook Pro 16″">
+  <div class="ia">
+    <p class="eyebrow" style="--i:0">Kapitel 06 · pixelview · Main Machine</p>
+    <h2 style="--i:1">MacBook Pro 16″</h2>
+    <p class="model" style="--i:2">M3 Pro · 36 GB · 512 GB</p>
+    <p class="lead" style="--i:3">Schnitt, Grading, Export. Leise, kühl, und der Akku hält länger als jeder Drehtag.</p>
+  </div>
+  <div class="ib">
+    <p class="ib-k">MacBook Pro 16″ · Specs</p>
+    <dl class="specs">
+      <div style="--i:0"><dt>Chip</dt><dd><b>Apple M3 Pro</b><span>12-Core CPU · 18-Core GPU · 16-Core Neural Engine</span></dd></div>
+      <div style="--i:1"><dt>Arbeitsspeicher</dt><dd><b>36 GB</b><span>Unified Memory</span></dd></div>
+      <div style="--i:2"><dt>Speicher</dt><dd><b>512 GB</b><span>SSD</span></dd></div>
+      <div style="--i:3"><dt>Display</dt><dd><b>16,2″ XDR</b><span>3456 × 2234 · ProMotion bis 120 Hz · bis 1.600 nits HDR</span></dd></div>
+      <div style="--i:4"><dt>Akku</dt><dd><b>bis 22 h</b><span>Videowiedergabe · 100 Wh</span></dd></div>
+      <div style="--i:5"><dt>Gewicht</dt><dd><b>2,14 kg</b><span>1,68 cm flach</span></dd></div>
+    </dl>
+  </div>
+  <div class="hs"><i></i><span>Liquid Retina XDR</span></div>
+  <div class="hs"><i></i><span>M3 Pro · 36 GB</span></div>
+</section>
+
+<section class="ch dev" id="nikon-zr" data-len="3.6" data-t="Nikon ZR">
+  <div class="ia">
+    <p class="eyebrow" style="--i:0">Kapitel 07 · pixelview · Main Kamera</p>
+    <h2 style="--i:1">Nikon ZR</h2>
+    <p class="model" style="--i:2">Z Cinema · mit RED-Farben</p>
+    <p class="lead" style="--i:3">Die Main Kamera. Vollformat, 6K RAW und RED Color Science in einem Body, der fast in die Jackentasche passt.</p>
+  </div>
+  <div class="ib">
+    <p class="ib-k">Nikon ZR · Specs</p>
+    <dl class="specs">
+      <div style="--i:0"><dt>Sensor</dt><dd><b>24,5 MP Vollformat</b><span>teilweise gestapelter CMOS · EXPEED 7</span></dd></div>
+      <div style="--i:1"><dt>Video</dt><dd><b>6K bis 60p</b><span>4K UHD bis 120p</span></dd></div>
+      <div style="--i:2"><dt>RAW</dt><dd><b>R3D NE 12-Bit</b><span>dazu N-RAW, ProRes RAW HQ, ProRes 422 HQ, H.265</span></dd></div>
+      <div style="--i:3"><dt>Dynamikumfang</dt><dd><b>15+ Blenden</b><span>Dual Base ISO 800 / 6400</span></dd></div>
+      <div style="--i:4"><dt>Stabilisierung</dt><dd><b>7,5 Blenden</b><span>Bildstabilisator im Body</span></dd></div>
+      <div style="--i:5"><dt>Monitor &amp; Audio</dt><dd><b>4″ · 1.000 nits</b><span>DCI-P3 · 32-Bit-Float-Audio intern</span></dd></div>
+    </dl>
+  </div>
+  <div class="hs"><i></i><span>Z-Mount · Vollformat</span></div>
+  <div class="hs"><i></i><span>4″ Monitor · 1.000 nits</span></div>
+</section>
+
+<section class="ch dev" id="nikkor" data-len="3.6" data-t="NIKKOR Z 24-70">
+  <div class="ia">
+    <p class="eyebrow" style="--i:0">Kapitel 08 · pixelview · Main Objektiv</p>
+    <h2 style="--i:1">NIKKOR Z 24–70 mm f/2.8 S II</h2>
+    <p class="lead" style="--i:3">Ein Objektiv für 90 Prozent vom Dreh. Interner Zoom, also bleibt die Länge gleich und der Gimbal bleibt ausbalanciert.</p>
+  </div>
+  <div class="ib">
+    <p class="ib-k">NIKKOR Z 24–70 · Specs</p>
+    <dl class="specs">
+      <div style="--i:0"><dt>Brennweite</dt><dd><b>24–70 mm</b><span>Standardzoom für das ganze Set</span></dd></div>
+      <div style="--i:1"><dt>Lichtstärke</dt><dd><b>f/2.8</b><span>durchgehend, über den ganzen Zoombereich</span></dd></div>
+      <div style="--i:2"><dt>Zoom</dt><dd><b>Intern</b><span>das erste 24-70 f/2.8 mit Innenzoom</span></dd></div>
+      <div style="--i:3"><dt>Aufbau</dt><dd><b>14 Linsen, 10 Gruppen</b><span>2 ED- und 3 asphärische Elemente</span></dd></div>
+      <div style="--i:4"><dt>Blende</dt><dd><b>11 Lamellen</b><span>runde, weiche Bokeh-Kreise</span></dd></div>
+      <div style="--i:5"><dt>Gewicht</dt><dd><b>ca. 675 g</b><span>Filtergewinde 77 mm</span></dd></div>
+    </dl>
+  </div>
+  <div class="hs"><i></i><span>11 Lamellen · f/2.8</span></div>
+  <div class="hs"><i></i><span>Interner Zoom</span></div>
+</section>
+
+<section class="ch dev" id="rs4-mini" data-len="3.8" data-t="DJI RS 4 Mini">
+  <div class="ia">
+    <p class="eyebrow" style="--i:0">Kapitel 09 · pixelview · Gimbal</p>
+    <h2 style="--i:1">DJI RS 4 Mini</h2>
+    <p class="model" style="--i:2">mit Nikon ZR + 24–70</p>
+    <p class="lead" style="--i:3">Die ruhige Hand. Der Griff wackelt, das Bild nicht. Schau hin: Die drei Motoren gleichen jede Bewegung aus.</p>
+  </div>
+  <div class="ib">
+    <p class="ib-k">RS 4 Mini · Specs</p>
+    <dl class="specs">
+      <div style="--i:0"><dt>Nutzlast</dt><dd><b>2 kg</b><span>getestet, ZR + 24-70 passen drauf</span></dd></div>
+      <div style="--i:1"><dt>Gewicht</dt><dd><b>ca. 890 g</b><span>inklusive Schnellwechselplatte</span></dd></div>
+      <div style="--i:2"><dt>Akku</dt><dd><b>bis 13 h</b><span>3.100 mAh · 30 Minuten laden, 5 Stunden drehen</span></dd></div>
+      <div style="--i:3"><dt>Achsensperren</dt><dd><b>Automatisch</b><span>2. Generation, entsperren beim Einschalten</span></dd></div>
+      <div style="--i:4"><dt>Hochformat</dt><dd><b>In Sekunden</b><span>schnellster Wechsel der RS-Serie</span></dd></div>
+      <div style="--i:5"><dt>Pan-Achse</dt><dd><b>360°</b><span>endlos drehbar</span></dd></div>
+    </dl>
+  </div>
+  <div class="hs"><i></i><span>OLED-Touchscreen</span></div>
+  <div class="hs"><i></i><span>3-Achsen-Stabilisierung</span></div>
+</section>
+
+<section class="ch outro" id="mehr" data-len="2.2" data-t="Mehr">
+  <div class="ia">
+    <p class="eyebrow" style="--i:0">Fortsetzung folgt</p>
+    <h2 style="--i:1">Weitere Geräte folgen.</h2>
+    <p class="lead" style="--i:2">Licht, Audio, was als Nächstes dazukommt, landet hier. Bis dahin: Hör rein, schau rein.</p>
+    <div class="row" style="--i:3"><a class="btn" href="https://uniquebaby.de/"><span class="bt">Zu UNIQUEBABY</span> <span aria-hidden="true">→</span></a><a class="btn btn-o" href="https://uniquebaby.de/universum"><span class="bt">Universum</span></a></div>
+    <nav class="foot" style="--i:4" aria-label="Footer"><span>© 2026 UNIQUEBABY</span><a href="https://uniquebaby.de/">Startseite</a><a href="https://uniquebaby.de/kontakt">Kontakt</a><a href="https://uniquebaby.de/impressum">Impressum</a><a href="https://uniquebaby.de/datenschutz">Datenschutz</a></nav>
+  </div>
+</section>
+
+</main>
+
+<noscript><style>.ld{display:none}</style></noscript>
+<script>window.UB_LANG_TOP='.hud-cta';</script>
+<script src="ub-i18n-en.js?v=1" defer></script><script src="ub-i18n.js?v=2611252" defer></script>
+<script src="assets/setup.js?v=1" defer></script>
+<script defer src="https://uniquebaby.de/api/t.js"></script>
+</body>
+</html>
