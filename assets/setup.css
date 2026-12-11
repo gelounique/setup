@@ -191,3 +191,18 @@ body.specs-on .shade-r{opacity:1}
 body.intro-on .shade-b{opacity:1}
 @media (max-width:820px){.shade-r{background:linear-gradient(0deg,rgba(5,5,6,.92) 0%,rgba(5,5,6,.7) 38%,transparent 58%)}}
 .hud-n{margin-right:150px}
+
+/* Ein Scroll = ein Kapitel */
+html.snap,html.snap body{overflow:hidden;height:100%;overscroll-behavior:none}
+html.snap #spacer{display:none}
+#nx{position:fixed;right:calc(var(--pad) + 22px);bottom:calc(var(--bot) - 4px);z-index:9;transform:translate(0,12px);display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 16px 0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(10,10,12,.45);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--soft);font:500 13px/1 "Instrument Sans",sans-serif;opacity:0;pointer-events:none;transition:opacity .5s var(--out),transform .5s var(--out),color .3s}
+#nx.vis{opacity:1;transform:translate(0,0);pointer-events:auto}
+body.specs-on #nx{right:50%;transform:translate(50%,12px)}
+body.specs-on #nx.vis{transform:translate(50%,0)}
+#nx b{color:#f4f4f6;font-weight:600}
+#nx i{width:1px;height:16px;background:rgba(255,255,255,.3);position:relative;overflow:hidden}
+#nx i::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:#fff;animation:drip 1.8s var(--out) infinite}
+#nx:hover{color:#f4f4f6}
+@media (max-width:820px){#nx{bottom:12px;height:34px;font-size:12px;right:50%;transform:translate(50%,10px)}#nx.vis{transform:translate(50%,0)}}
+.nogl #nx{display:none}
+@media (max-width:820px){.dev .ib,.person .ia,.dev .ia{margin-bottom:38px}}
