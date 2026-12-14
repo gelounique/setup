@@ -72,8 +72,8 @@ p{margin:0}
 #story .ch.on{visibility:visible}
 .ch a,.ch button{pointer-events:auto}
 .ia,.ib{position:absolute}
-.ia>*,.ib>*,.specs>div{opacity:0;transform:translateY(22px);filter:blur(8px);transition:opacity .7s var(--out),transform .9s var(--out),filter .7s var(--out);transition-delay:calc(var(--i,0)*70ms)}
-.ch.a .ia>*,.ch.b .ib>*,.ch.b .specs>div{opacity:1;transform:none;filter:none}
+.ia>*,.ib>*,.specs>div{opacity:0;transform:translate3d(0,22px,0);transition:opacity .8s var(--out),transform 1s var(--out);transition-delay:calc(var(--i,0)*70ms)}
+.ch.a .ia>*,.ch.b .ib>*,.ch.b .specs>div{opacity:1;transform:none}
 .ch.b .specs>div{transition-delay:calc(.12s + var(--i,0)*90ms)}
 .ch.b .ib>.specs{transition-delay:0s}
 
@@ -175,7 +175,7 @@ h2{font-size:clamp(40px,5.4vw,92px);margin-bottom:14px}
 .nogl #gl,.nogl .fade,.nogl #spacer,.nogl .rail,.nogl .hs,.nogl .cue{display:none}
 .nogl #story .ch{position:relative;visibility:visible;min-height:auto;padding:120px var(--pad) 40px}
 .nogl .ia,.nogl .ib{position:static;transform:none;max-width:760px;width:auto}
-.nogl .ia>*,.nogl .ib>*,.nogl .specs>div{opacity:1;transform:none;filter:none}
+.nogl .ia>*,.nogl .ib>*,.nogl .specs>div{opacity:1;transform:none}
 .nogl .outro .ia{transform:none;justify-items:start;text-align:left}
 .nogl .dev .ib{margin-top:28px}
 
@@ -215,3 +215,8 @@ body.grabbing,body.grabbing *{cursor:grabbing!important;user-select:none}
 #dh span::before{content:"⟷";margin-right:7px;color:#f4f4f6}
 @media (max-width:820px){#dh{bottom:56px}}
 .nogl #dh{display:none}
+
+/* WebGL-Kontext verloren (z. B. iOS bei Speicherdruck) */
+#glx{position:fixed;inset:0;z-index:300;display:none;place-content:center;justify-items:center;gap:14px;background:rgba(5,5,6,.92);color:#f4f4f6;font:500 15px/1.4 "Instrument Sans",sans-serif;text-align:center;padding:24px}
+#glx.on{display:grid}
+#glx button{height:46px;padding:0 20px;border-radius:13px;border:0;background:#f4f4f6;color:#050506;font:600 15px/1 "Instrument Sans",sans-serif;cursor:pointer}
