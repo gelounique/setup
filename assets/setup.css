@@ -220,3 +220,9 @@ body.grabbing,body.grabbing *{cursor:grabbing!important;user-select:none}
 #glx{position:fixed;inset:0;z-index:300;display:none;place-content:center;justify-items:center;gap:14px;background:rgba(5,5,6,.92);color:#f4f4f6;font:500 15px/1.4 "Instrument Sans",sans-serif;text-align:center;padding:24px}
 #glx.on{display:grid}
 #glx button{height:46px;padding:0 20px;border-radius:13px;border:0;background:#f4f4f6;color:#050506;font:600 15px/1 "Instrument Sans",sans-serif;cursor:pointer}
+
+/* Ladebalken läuft, bevor der 3D-Code da ist */
+.ld:not(.go) .ld-bar i{width:34%;animation:ld-sweep 1.3s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes ld-sweep{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
+.ld:not(.go) .ld-fill{animation:ld-pulse 1.6s ease-in-out infinite;clip-path:none;opacity:.35}
+@keyframes ld-pulse{50%{opacity:.7}}
